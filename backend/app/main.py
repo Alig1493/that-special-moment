@@ -32,6 +32,7 @@ app.include_router(reels_router)
 
 
 @app.get("/health", response_model=HealthResponse, tags=["system"])
+@app.get("/healthcheck", response_model=HealthResponse, tags=["system"])
 def health() -> HealthResponse:
     return HealthResponse()
 

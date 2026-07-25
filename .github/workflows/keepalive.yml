@@ -1,0 +1,10 @@
+name: keepalive
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # every 10 minutes
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS -o /dev/null --max-time 30 https://that-special-moment.onrender.com/healthcheck || true
