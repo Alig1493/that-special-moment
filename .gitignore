@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Local runtime data
+data/*
+!data/README.md
+backend/data/
+*.db
+*.log
+
+# Build artifacts
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# E2E artifacts
+e2e/test-results/
+e2e/playwright-report/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+.worktrees/
